@@ -84,6 +84,8 @@
   filter: grayscale(80%) brightness(0.6);
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   transform-origin: bottom center;
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, black 15%);
+  mask-image: linear-gradient(to top, transparent 0%, black 15%);
 }
 
 .character-slot:hover .character-slot__img,
