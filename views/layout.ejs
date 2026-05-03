@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="El foro privado de Los Pibes. Publicaciones, servidores de juegos, eventos y más.">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="navbar-container"></nav>
+    <main id="main-content" role="main"></main>
+    <footer id="footer-container"></footer>
+    <div id="modal-container"></div>
+    <div id="toast-container"></div>
+    <div id="page-loader" class="loader-overlay">
+      <div class="loader-logo">
+        <span class="gradient-text">ThePibes</span>
+        <div class="loader-spinner"></div>
+      </div>
+    </div>
+  </div>
+  <script src="/js/app.js" type="module"></script>
+</body>
+</html>
